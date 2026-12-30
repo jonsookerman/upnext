@@ -1,5 +1,5 @@
 # upnext
-Upnext is a magazine-style guide to upcoming new TV shows, season premieres and specials, updated weekly.
+UpNext is a magazine-style guide to upcoming new TV shows, season premieres and specials, updated weekly.
 
 - `index.html`: the whole site. Settings and listings are at the top of its script.
 - `server/update.sh`: run on a schedule by the web server to download the latest page.
