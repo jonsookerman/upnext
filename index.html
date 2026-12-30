@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NextUp: New TV Shows, Season Premieres and Specials</title>
+<meta name="description" content="NextUp is a preview guide to what's about to be on TV: new shows, season premieres and specials, listed by date, time and network. Circle the ones you want to watch.">
+<meta name="theme-color" content="#ffb52e">
+<meta name="robots" content="index, follow">
+
+<link rel="canonical" href="https://nextup.sookerman.com/">
+<meta property="og:url" content="https://nextup.sookerman.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NextUp">
+<meta property="og:title" content="NextUp: New TV Shows, Season Premieres and Specials">
+<meta property="og:description" content="The preview issue, back again. New shows, season premieres and specials by date, time and network.">
+<meta property="og:image" content="https://placehold.co/1200x630/ffb52e/2b1420/png?text=NextUp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="NextUp">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M20 4l12 13L44 4' fill='none' stroke='%232b1420' stroke-width='5' stroke-linecap='round'/%3E%3Crect x='4' y='16' width='56' height='42' rx='11' fill='%23d3301d'/%3E%3Crect x='11' y='23' width='42' height='28' rx='7' fill='%23fff8ea'/%3E%3Cpath d='M27 29l13 8-13 8z' fill='%232b1420'/%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Libre+Franklin:wght@400;600;800&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"NextUp","url":"https://nextup.sookerman.com/","description":"A preview guide to new TV shows, season premieres and specials."}
+</script>
+
+<style>
+:root{
+  color-scheme:light;
+  --paper:#fff8ea; --gold:#ffb52e; --gold-pale:#ffe3a6; --ink:#2b1420; --soft:#6a4d58;
+  --red:#d3301d; --teal:#0b6566; --plum:#7a2560; --rule:#e5d3b5;
+  --display:"Caprasimo","Cooper Black",Georgia,serif;
+  --body:"Libre Franklin","Franklin Gothic Medium","Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:67px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.55 var(--body);overflow-x:clip}
+h1,h2,h3,p,ul,dl,dd,figure{margin:0}
+ul{padding:0;list-style:none}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.06;text-wrap:balance}
+h2{font-size:clamp(34px,4.6vw,52px)}
+a{color:inherit}
+svg{display:block}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px;border-radius:4px}
+.dark :focus-visible{outline-color:var(--gold)}
+.wrap{max-width:1240px;margin-inline:auto}
+.band{padding:clamp(52px,7vw,96px) max(5vw,16px)}
+.lede{max-width:58ch;margin-top:14px;font-size:18px;color:var(--soft)}
+.skip{position:absolute;left:-999px;top:8px;z-index:60;background:var(--ink);color:#fff;padding:12px 18px}
+.skip:focus{left:16px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border:2px solid var(--ink);border-radius:999px;background:transparent;font-weight:800;text-decoration:none;transition:background .15s,color .15s}
+.btn:hover{background:var(--ink);color:var(--paper)}
+.btn.main{background:var(--ink);color:var(--paper)}
+.btn.main:hover{background:var(--red);border-color:var(--red);color:#fff}
+.more{margin-top:32px}
+[hidden]{display:none!important}
+
+/* Navigation */
+.top{position:sticky;top:0;z-index:50;background:var(--paper);border-bottom:2px solid var(--ink)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:66px;padding-inline:max(5vw,16px)}
+.bar>.wrap{display:flex;align-items:center;justify-content:space-between;width:100%}
+.logo{display:flex;align-items:center;gap:10px;font:400 28px/1 var(--display);text-decoration:none}
+.logo svg{width:36px;height:36px}
+.links{display:flex;gap:4px}
+.links a{display:flex;align-items:center;min-height:44px;padding:0 13px;font-weight:600;font-size:16px;text-decoration:none;border-radius:999px}
+.links a:hover{background:var(--gold-pale)}
+.burger{display:none;width:48px;height:48px;border:0;background:none;padding:12px}
+.burger i{display:block;height:3px;border-radius:2px;background:var(--ink);transition:transform .2s,opacity .2s}
+.burger i+i{margin-top:6px}
+.burger[aria-expanded=true] i:nth-child(1){transform:translateY(9px) rotate(45deg)}
+.burger[aria-expanded=true] i:nth-child(2){opacity:0}
+.burger[aria-expanded=true] i:nth-child(3){transform:translateY(-9px) rotate(-45deg)}
+@media(max-width:860px){
+  .burger{display:block;margin-right:-12px}
+  .links{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;padding:8px max(5vw,16px) 20px;background:var(--paper);border-bottom:2px solid var(--ink);max-height:calc(100vh - 68px);overflow:auto}
+  .links.open{display:flex}
+  .links a{min-height:54px;font:400 24px/1 var(--display);padding:0;border-radius:0;border-bottom:1px solid var(--rule)}
+  .links a:last-child{border:0}
+}
+
+/* Hero */
+.hero{background:var(--gold);padding:clamp(36px,5vw,72px) max(5vw,16px) 0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,4vw,64px);align-items:center}
+.hero h1{font-size:clamp(42px,4.9vw,68px);line-height:1}
+.hero .say{margin-top:20px;font-size:19px;max-width:44ch}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.count{margin-top:24px;font-weight:600;font-size:16px}
+.set{position:relative;padding-top:86px}
+.ant{position:absolute;top:0;left:26%;width:40%;height:90px}
+.tv{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr) clamp(66px,17%,112px);gap:clamp(10px,2%,18px);padding:clamp(12px,2.6%,22px);background:var(--red);border-radius:34px;box-shadow:inset 0 5px 0 #ec5a41,inset 0 -9px 0 #a31f12}
+.screen{position:relative;aspect-ratio:4/3;border-radius:26px/30px;overflow:hidden;background:#1a0d14;border:clamp(6px,1.2vw,11px) solid var(--ink)}
+.screen{display:flex;flex-direction:column}
+.screen .pic{position:relative;flex:1;min-height:0}
+.screen .pic svg{position:absolute;inset:0;width:100%;height:100%}
+.cap{flex:none;padding:10px clamp(12px,3%,20px) 14px;background:var(--ink);color:var(--paper)}
+.cap b{display:block;font:400 clamp(18px,2.6vw,32px)/1.1 var(--display)}
+.cap span{display:block;font-size:clamp(14px,1.4vw,16px);font-weight:600;color:var(--gold);margin-bottom:3px}
+.snow{position:absolute;inset:0;opacity:0;pointer-events:none;background:repeating-linear-gradient(0deg,#fff 0 2px,#444 2px 5px,#bbb 5px 6px,#222 6px 9px)}
+.snow.on{animation:snow .32s steps(4)}
+@keyframes snow{0%{opacity:1;background-position:0 0}60%{opacity:.85;background-position:0 23px}100%{opacity:0;background-position:0 -31px}}
+.panel{display:flex;flex-direction:column;align-items:center;gap:8%;padding:12% 0;background:#a31f12;border-radius:18px}
+.knob{width:clamp(48px,72%,74px);aspect-ratio:1;border-radius:50%;border:4px solid var(--ink);background:var(--gold-pale);position:relative;padding:0;transition:transform .25s}
+.knob::before{content:"";position:absolute;left:50%;top:6px;width:6px;height:42%;margin-left:-3px;border-radius:3px;background:var(--ink)}
+.knob:hover{background:#fff}
+.knob:focus-visible{outline-color:#fff;border-radius:50%}
+.chan{font-size:14px;font-weight:800;color:#fff;line-height:1}
+.grill{flex:1;width:66%;background:repeating-linear-gradient(0deg,var(--ink) 0 4px,transparent 4px 10px);border-radius:4px}
+.legs{position:relative;height:clamp(30px,5vw,64px);margin:-2px 12% 0;display:flex;justify-content:space-between}
+.legs i{width:16px;height:100%;background:var(--ink)}
+.legs i:first-child{transform:skewX(14deg)}.legs i:last-child{transform:skewX(-14deg)}
+.floor{height:clamp(14px,2vw,26px);background:var(--ink);margin-inline:calc(-1*max(5vw,16px))}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.set{padding-top:58px}.ant{height:62px}.tv{border-radius:26px}}
+@media(max-width:600px){.screen{aspect-ratio:1}}
+@media(max-width:420px){.acts .btn{flex:1 1 100%}}
+
+/* Pen circle */
+.ring{position:relative;display:inline-block}
+.ring svg{position:absolute;left:-14px;top:-9px;width:calc(100% + 28px);height:calc(100% + 18px);overflow:visible;pointer-events:none;display:none}
+.ring path{fill:none;stroke:var(--red);stroke-width:3.5;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.on .ring svg{display:block}
+.on.fresh .ring svg{animation:draw .5s ease-out both}
+@keyframes draw{from{clip-path:inset(-10px 100% -10px -10px)}to{clip-path:inset(-10px)}}
+.pen{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px 0 10px;border:0;background:none;font-size:15px;font-weight:800;color:var(--red);border-radius:999px}
+.pen:hover{background:rgba(211,48,29,.1)}
+.pen svg{width:20px;height:20px;flex:none}
+
+/* New shows */
+.when{font-weight:800;font-size:15px;color:var(--red)}
+.lead{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);margin-top:36px;background:var(--ink);color:var(--paper);border-radius:22px;overflow:hidden}
+.lead .pic svg{width:100%;height:100%;min-height:280px}
+.lead .txt{padding:clamp(24px,3.4vw,48px);align-self:center}
+.lead h3{font-size:clamp(32px,3.8vw,50px);margin:10px 0 14px}
+.lead .when{color:var(--gold)}
+.lead .pen{color:var(--gold);margin:16px 0 0 -10px}
+.lead .pen:hover{background:rgba(255,181,46,.15)}
+.lead .ring path{stroke:#ff6a4f}
+.lead .who{margin-top:12px;font-size:16px;color:#e4cdbf}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:44px 28px;margin-top:44px}
+.card{display:flex;flex-direction:column}
+.card .pic{border-radius:16px;overflow:hidden;margin-bottom:16px}
+.card .pic svg{width:100%;height:auto;aspect-ratio:4/3}
+.card h3{font-size:27px;margin:6px 0 9px}
+.card p{font-size:16px}
+.card .who{color:var(--soft);font-size:15px;margin-top:8px}
+.card .pen{margin:8px 0 0 -10px;align-self:flex-start}
+@media(max-width:760px){.lead{grid-template-columns:minmax(0,1fr)}.lead .pic svg{min-height:0;aspect-ratio:4/3}}
+
+/* Season premieres */
+.seasons{background:var(--teal);color:#fff}
+.seasons .lede{color:#cfe8e2}
+.sgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:0 32px;margin-top:36px}
+.sea{display:grid;grid-template-columns:84px minmax(0,1fr);gap:14px;align-items:center;padding:18px 0;border-top:2px solid rgba(255,255,255,.28)}
+.sea .num{margin:0;font:400 60px/1 var(--display);color:var(--gold);text-align:center;letter-spacing:-.02em}
+.sea .num small{display:block;margin-bottom:4px;font:600 14px/1.2 var(--body);letter-spacing:0;color:#cfe8e2}
+.sea h3{font-size:22px}
+.sea p{font-size:15px;margin-top:5px;color:#e2f1ed}
+.sea .tag{font-weight:800;color:var(--gold)}
+.seasons .btn{border-color:#fff}.seasons .btn:hover{background:#fff;color:var(--teal)}
+
+/* Specials */
+.specials{background:var(--ink);color:var(--paper)}
+.specials .lede{color:#dcc5bd}
+.nights{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:20px;margin-top:36px}
+.night{border-radius:18px;overflow:hidden;background:var(--plum);display:flex;flex-direction:column}
+.night svg{width:100%;height:auto;aspect-ratio:4/3}
+.night div{padding:20px 20px 24px}
+.night h3{font-size:27px;margin:4px 0 8px}
+.night p{font-size:16px}
+.night .when{color:var(--gold)}
+.slist{margin-top:40px}
+.slist li{display:grid;grid-template-columns:150px minmax(0,1fr) auto;gap:6px 24px;align-items:baseline;padding:16px 0;border-top:1px solid #5d3d4c}
+.slist h3{font-size:22px}
+.slist .when{color:var(--gold)}
+.slist p{grid-column:2;font-size:16px;color:#dcc5bd}
+.slist .net{font-size:15px;font-weight:600}
+@media(max-width:640px){.slist li{grid-template-columns:minmax(0,1fr)}.slist p{grid-column:1}}
+
+/* Calendar */
+.tools{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px;align-items:center}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{min-height:46px;padding:0 17px;border:2px solid var(--ink);border-radius:999px;background:none;font-weight:700;font-size:15px}
+.chips button:hover{background:var(--gold-pale)}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.tools input,.tools select{height:46px;border:2px solid var(--ink);border-radius:999px;background:#fff;padding:0 18px;font-size:16px}
+.tools input{flex:1 1 220px}
+.tools select{flex:0 1 190px}
+.sum{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin:20px 0 16px;min-height:50px}
+.sum p{font-weight:600}
+.day{display:grid;grid-template-columns:170px minmax(0,1fr);gap:8px 28px;border-top:3px solid var(--ink);padding:18px 0 22px}
+.day>h3{font-size:25px}
+.day>h3 span{display:block;font:600 15px/1.4 var(--body);color:var(--soft)}
+.row{display:grid;grid-template-columns:96px minmax(0,1fr) 128px;gap:4px 18px;align-items:center;padding:9px 0}
+.row+.row{border-top:1px solid var(--rule)}
+.row .t{font-weight:800;font-size:15px}
+.row .n{font-weight:800;font-size:18px;line-height:1.3}
+.row .m{font-size:15px;color:var(--soft);margin-top:4px}
+.kind{font-weight:800}
+.kind.new{color:var(--red)}.kind.season{color:var(--teal)}.kind.special{color:var(--plum)}
+.row .pen{justify-self:end}
+.none{border-top:3px solid var(--ink);padding:32px 0;font-size:18px}
+@media(max-width:720px){
+  .day{grid-template-columns:minmax(0,1fr)}
+  .day>h3 span{display:inline;margin-left:8px}
+  .row{grid-template-columns:minmax(0,1fr) auto}
+  .row .t{grid-column:1/-1}
+  .tools input,.tools select{flex:1 1 100%}
+}
+
+/* About, FAQ */
+.about{background:var(--gold-pale)}
+.about .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,88px)}
+.about p+p{margin-top:16px}
+.about .copy{margin-top:20px;max-width:46ch;font-size:18px}
+details{border-top:2px solid var(--ink)}
+details:last-child{border-bottom:2px solid var(--ink)}
+summary{display:flex;justify-content:space-between;gap:20px;align-items:center;padding:18px 0;font-weight:800;font-size:19px;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font:400 32px/1 var(--display);color:var(--red)}
+details[open] summary::after{content:"–"}
+details p{padding:0 40px 22px 0;max-width:62ch}
+@media(max-width:860px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* Contact */
+.contact .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,88px)}
+.mail{display:inline-block;margin-top:24px;font:400 clamp(21px,2.3vw,28px)/1.2 var(--display);color:var(--red);overflow-wrap:anywhere}
+.social{display:flex;gap:10px;margin-top:22px}
+.social a{display:grid;place-items:center;width:50px;height:50px;border-radius:50%;background:var(--ink);color:var(--paper)}
+.social a:hover{background:var(--red)}
+.social svg{width:22px;height:22px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+form label{font-weight:700;font-size:16px}
+form .full{grid-column:1/-1}
+form input:not([type=checkbox]),form textarea,form select{display:block;width:100%;margin-top:6px;padding:13px 15px;border:2px solid var(--ink);border-radius:12px;background:#fff;font-size:17px;font-weight:400}
+form textarea{min-height:150px;resize:vertical}
+.trap{position:absolute;left:-9999px}
+.said{font-weight:700}.said.bad{color:var(--red)}.said.ok{color:var(--teal)}
+@media(max-width:860px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){form{grid-template-columns:minmax(0,1fr)}}
+
+/* Footer */
+footer{background:var(--red);color:#fff;padding:44px max(5vw,16px)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:24px 40px;justify-content:space-between;align-items:center}
+footer .logo{font-size:34px}
+footer ul{display:flex;flex-wrap:wrap;gap:0 22px}
+footer li a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-underline-offset:4px}
+footer p{width:100%;font-size:15px}
+footer :focus-visible{outline-color:#fff}
+
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+@media print{.top,.tools,.pen,.contact,.more,.acts{display:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the listings</a>
+
+<header class="top">
+  <nav class="bar" aria-label="Main">
+    <div class="wrap">
+      <a class="logo" href="#home" aria-label="NextUp home">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M20 4l12 13L44 4" fill="none" stroke="#2b1420" stroke-width="5" stroke-linecap="round"/><rect x="4" y="16" width="56" height="42" rx="11" fill="#d3301d"/><rect x="11" y="23" width="42" height="28" rx="7" fill="#fff8ea"/><path d="M27 29l13 8-13 8z" fill="#2b1420"/></svg>
+        NextUp
+      </a>
+      <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="links" aria-label="Menu"><i></i><i></i><i></i></button>
+      <div class="links" id="links">
+        <a href="#new">New shows</a>
+        <a href="#seasons">Season premieres</a>
+        <a href="#specials">Specials</a>
+        <a href="#calendar">Calendar</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero" id="home">
+    <div class="wrap">
+      <div>
+        <h1>Your next favorite show starts soon.</h1>
+        <p class="say">New shows, season premieres and specials, laid out by date and channel. It's the preview issue you used to wait for, and you can still circle the good ones in red.</p>
+        <div class="acts">
+          <a class="btn main" href="#calendar">See what's on</a>
+          <a class="btn" href="#new">Meet the new shows</a>
+        </div>
+        <p class="count" id="count"></p>
+      </div>
+      <div class="set">
+        <svg class="ant" viewBox="0 0 200 90" preserveAspectRatio="none" aria-hidden="true"><path d="M100 90L34 8M100 90L172 14" stroke="#2b1420" stroke-width="5" stroke-linecap="round"/><circle cx="34" cy="8" r="7" fill="#d3301d"/><circle cx="172" cy="14" r="7" fill="#d3301d"/></svg>
+        <div class="tv" role="group" aria-label="Coming up next">
+          <div class="screen">
+            <div class="pic" id="tvpic"></div>
+            <div class="cap" aria-live="polite"><span id="tvwhen"></span><b id="tvname"></b></div>
+            <div class="snow" id="snow"></div>
+          </div>
+          <div class="panel">
+            <button class="knob" id="knob" type="button" aria-label="Turn to the next show"></button>
+            <span class="chan" id="chan" aria-hidden="true"></span>
+            <div class="grill"></div>
+          </div>
+        </div>
+        <div class="legs" aria-hidden="true"><i></i><i></i></div>
+      </div>
+    </div>
+    <div class="floor"></div>
+  </section>
+
+  <noscript><p class="band">The listings on this page need JavaScript. Please turn it on to see the shows.</p></noscript>
+
+  <section class="band" id="new" aria-labelledby="h-new">
+    <div class="wrap">
+      <h2 id="h-new">New shows</h2>
+      <p class="lede">First episodes, in the order they arrive.</p>
+      <div id="lead"></div>
+      <div class="cards" id="cards"></div>
+      <button class="btn more" id="moreNew" type="button">Show all new shows</button>
+    </div>
+  </section>
+
+  <section class="band seasons dark" id="seasons" aria-labelledby="h-sea">
+    <div class="wrap">
+      <h2 id="h-sea">Season premieres</h2>
+      <p class="lede">The big number is the season that's starting.</p>
+      <div class="sgrid" id="sgrid"></div>
+      <button class="btn more" id="moreSea" type="button">Show all season premieres</button>
+    </div>
+  </section>
+
+  <section class="band specials dark" id="specials" aria-labelledby="h-spe">
+    <div class="wrap">
+      <h2 id="h-spe">Specials</h2>
+      <p class="lede">One night only: awards, concerts, stand-up and live events.</p>
+      <div class="nights" id="nights"></div>
+      <ul class="slist" id="slist"></ul>
+    </div>
+  </section>
+
+  <section class="band" id="calendar" aria-labelledby="h-cal">
+    <div class="wrap">
+      <h2 id="h-cal">What's on, day by day</h2>
+      <p class="lede">Times are Eastern. Circle a show and it stays on your list the next time you visit in this browser.</p>
+      <div class="tools">
+        <div class="chips" id="chips" role="group" aria-label="Filter by type">
+          <button type="button" data-k="all" aria-pressed="true">Everything</button>
+          <button type="button" data-k="new" aria-pressed="false">New shows</button>
+          <button type="button" data-k="season" aria-pressed="false">Season premieres</button>
+          <button type="button" data-k="special" aria-pressed="false">Specials</button>
+          <button type="button" data-k="mine" aria-pressed="false">My circled shows</button>
+        </div>
+        <label class="sr" for="find">Search by title, star or network</label>
+        <input id="find" type="search" placeholder="Search title, star or network" autocomplete="off">
+        <label class="sr" for="netpick">Network or service</label>
+        <select id="netpick"><option value="">All networks</option></select>
+      </div>
+      <div class="sum">
+        <p id="found" aria-live="polite"></p>
+        <button class="btn" id="ics" type="button" hidden>Add circled shows to my calendar</button>
+      </div>
+      <div id="days"></div>
+    </div>
+  </section>
+
+  <section class="band about" id="about" aria-labelledby="h-abo">
+    <div class="wrap">
+      <div>
+        <h2 id="h-abo">The page you turned to first</h2>
+        <div class="copy">
+          <p>There was a time when the preview issue landed and you read it with a pen in your hand. New shows got a picture and a paragraph. Returning favorites got a date. By the last page you had your season planned.</p>
+          <p>NextUp brings that back. No reviews or recaps here, only what's about to start, when it's on and where to find it.</p>
+        </div>
+      </div>
+      <div>
+        <details open><summary>Where do the dates come from?</summary><p>From network announcements and published premiere calendars. This edition was put together on <span id="asof"></span>. Schedules do change, so check with the network before the night.</p></details>
+        <details><summary>What time zone are the listings in?</summary><p>Eastern. Most network shows air an hour earlier on the clock in the Central zone. Live events such as awards shows air at the same moment everywhere, unless your station delays them.</p></details>
+        <details><summary>Why do some shows have no time?</summary><p>Streaming services release episodes for the day rather than a time slot, so those say "Streaming." If a network hasn't published a time, the listing says so.</p></details>
+        <details><summary>Why isn't my show listed?</summary><p>NextUp covers brand-new series, the first episode of a new season, and specials. Shows coming back from a winter break in the middle of a season are left out, and so are shows without an announced date.</p></details>
+        <details><summary>Who can see the shows I circle?</summary><p>Only you. Your list is stored in your own browser and isn't sent anywhere. Clearing your browser data erases it.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="band contact" id="contact" aria-labelledby="h-con">
+    <div class="wrap">
+      <div>
+        <h2 id="h-con">Letters to the editor</h2>
+        <p class="lede">Spotted a wrong date, or a premiere that's missing? Send a note.</p>
+        <a class="mail" id="mail" href="#contact"></a>
+        <div class="social" id="social"></div>
+      </div>
+      <form id="form" method="post" novalidate>
+        <label for="f-name">Name<input id="f-name" name="name" autocomplete="name" required></label>
+        <label for="f-email">Email<input id="f-email" name="email" type="email" autocomplete="email" required></label>
+        <label class="full" for="f-topic">What's it about?
+          <select id="f-topic" name="topic"><option>A missing show or special</option><option>A wrong date or time</option><option>Something else</option></select></label>
+        <label class="full" for="f-msg">Message<textarea id="f-msg" name="message" required></textarea></label>
+        <label class="trap" aria-hidden="true">Leave this empty<input type="checkbox" name="botcheck" tabindex="-1"></label>
+        <div class="full"><button class="btn main" id="send" type="submit">Send message</button></div>
+        <p class="said full" id="said" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="logo" href="#home">NextUp</a>
+    <ul>
+      <li><a href="#new">New shows</a></li><li><a href="#seasons">Season premieres</a></li><li><a href="#specials">Specials</a></li><li><a href="#calendar">Calendar</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li>
+    </ul>
+    <p>© <span id="year">2026</span> NextUp. An independent fan-made guide. Show titles belong to their owners, and the illustrations are original to this site.</p>
+  </div>
+</footer>
+
+<script>
+{
+/* ============================================================
+   1. YOUR SETTINGS. Email, contact form and social links.
+   ============================================================ */
+const CONFIG = {
+  email: "tvinfo@sookerman.com",
+  // Web3Forms: get a free key at https://web3forms.com and paste it in formKey.
+  // Formspree: set formUrl to your https://formspree.io/f/... address and leave formKey empty.
+  formUrl: "https://api.web3forms.com/submit",
+  formKey: "47b92299-0e4f-4e73-8c46-76b66eec2054",
+  // Optional. Example: { Instagram: "https://www.instagram.com/yourname" }
+  social: {}
+};
+
+/* ============================================================
+   2. THE LISTINGS. Add, edit or delete lines here.
+   date  "YYYY-MM-DD"
+   time  Eastern, 24-hour, such as "20:00". Leave "" for streaming,
+         or use "tba" when a network hasn't given a time.
+   kind  "new", "season" or "special"
+   n     season number (season premieres only)
+   art   name of a drawing in section 3 (optional)
+   big   true puts a special in the picture row
+   A listing disappears from the page the day after its date.
+   ============================================================ */
+const UPDATED = "2026-12-30";
+const SHOWS = [
+  // New shows
+  {kind:"new",date:"2027-01-01",time:"",title:"The Twin",net:"Netflix",art:"twin",about:"A new drama series for New Year's Day.",who:"Jamie Dornan, Mackenzie Davis"},
+  {kind:"new",date:"2027-01-02",time:"20:00",title:"The Rockford Files",net:"NBC",art:"rockford",about:"Jim Rockford is out on parole for a crime he didn't commit and back to work as a private eye in Los Angeles. This is a special early airing. The regular slot starts Thursday, January 7 at 8.",who:"David Boreanaz, Michaela McManus, Felix Solis, Jacki Weaver"},
+  {kind:"new",date:"2027-01-03",time:"20:00",title:"Baywatch",net:"Fox",art:"beach",about:"Hobie Buchannon now runs the beach his father once did, and the daughter he never knew about wants to join the team. It airs early after football, then moves to Wednesdays at 9 on January 6.",who:"Stephen Amell, Jessica Belkin, Shay Mitchell, David Chokachi"},
+  {kind:"new",date:"2027-01-05",time:"22:00",title:"Surviving a Scandal",net:"ABC",art:"tabloid",about:"A documentary series about people whose private lives became tabloid front pages, from Milli Vanilli to Joey Buttafuoco."},
+  {kind:"new",date:"2027-01-06",time:"21:00",title:"Stacks of Cash",net:"CBS",art:"cash",about:"A new prime-time game show.",who:"Hosted by Mike O'Malley"},
+  {kind:"new",date:"2027-01-06",time:"",title:"The Wanted Man",net:"Apple TV",art:"wall",about:"The head of a British crime syndicate is betrayed, locked up and planning his way out.",who:"Hugh Laurie, Thandiwe Newton, Stephen Dillane"},
+  {kind:"new",date:"2027-01-06",time:"22:00",title:"The Rookie: North",net:"ABC",art:"north",about:"After a home invasion, Alex Holland starts over as a rookie cop in the Pacific Northwest. A spinoff of The Rookie.",who:"Jay Ellis, Janet Montgomery, Karen Fukuhara, Chris Sullivan"},
+  {kind:"new",date:"2027-01-10",time:"",title:"Bosch: Start of Watch",net:"MGM+",art:"city",about:"Los Angeles, 1992. Harry Bosch is 26 and brand new to patrol in this prequel.",who:"Cameron Monaghan, Omari Hardwick"},
+  {kind:"new",date:"2027-01-13",time:"",title:"Criminal",net:"Prime Video",art:"blinds",about:"Crooks, heists and bad luck, from the comics by Ed Brubaker and Sean Phillips. Four episodes now and four more on January 27.",who:"Charlie Hunnam, Adria Arjona, Emilia Clarke, Luke Evans"},
+  {kind:"new",date:"2027-01-13",time:"",title:"The Spot",net:"Hulu",art:"road",about:"A surgeon and her schoolteacher husband are pulled into the mystery of a child's hit-and-run.",who:"Claire Danes, Ewan McGregor, Daveed Diggs"},
+  {kind:"new",date:"2027-01-20",time:"",title:"Bloodaxe",net:"Prime Video",art:"ship",about:"Erik Bloodaxe and his wife Gunnhild fight for the throne of tenth-century Norway. All eight episodes arrive at once.",who:"Xavier Molyneux, Jessica Madsen, Levi Miller"},
+  {kind:"new",date:"2027-01-22",time:"",title:"Neuromancer",net:"Apple TV",art:"grid",about:"William Gibson's landmark cyberpunk novel becomes a series about a burned-out hacker named Case. It opens with two episodes.",who:"Callum Turner, Briana Middleton, Mark Strong, Peter Sarsgaard"},
+  {kind:"new",date:"2027-01-23",time:"20:00",title:"Blue Planet III",net:"BBC America",art:"whale",about:"The landmark ocean documentary returns with a new series. Also on AMC+."},
+  {kind:"new",date:"2027-01-27",time:"",title:"She's Fine",net:"Apple TV",art:"flamingo",about:"Fresh from a messy divorce, Heidi ends up managing her father's love life at his retirement community. It opens with two episodes.",who:"Elizabeth Banks, Ted Danson, Katey Sagal, Rob Delaney"},
+  {kind:"new",date:"2027-02-08",time:"20:30",title:"Sunset P.I.",net:"NBC",art:"lens",about:"A comedy about Los Angeles private eyes, from the Brooklyn Nine-Nine team.",who:"Jake Johnson, Jane Levy, Langston Kerman, Keith David"},
+  {kind:"new",date:"2027-02-09",time:"20:00",title:"The Interrogator",net:"Fox",art:"lamp",about:"A former MI6 agent leads a team of outsiders who get answers from very dangerous people when nothing else has worked.",who:"Stephen Fry, Jenna Elfman, Jessica Sula, Michael Beach"},
+  {kind:"new",date:"2027-02-10",time:"",title:"Barbershop",net:"Prime Video",art:"pole",about:"Trav Walker comes home to Chicago to carry on at his grandfather's shop, and finds a new crew behind the chairs. All eight episodes at once.",who:"Jermaine Fowler, Roy Wood Jr., Punkie Johnson, Bokeem Woodbine"},
+  {kind:"new",date:"2027-02-10",time:"",title:"Prodigies",net:"Apple TV",art:"piano",about:"Two former child prodigies, together since they were nine, wonder in their thirties if this is really it. A romantic comedy.",who:"Ayo Edebiri, Will Sharpe, John Malkovich"},
+  {kind:"new",date:"2027-02-12",time:"20:00",title:"Einstein",net:"CBS",art:"board",about:"Albert Einstein's great-grandson is a brilliant, reckless professor who lands in legal trouble and starts solving cases with a detective.",who:"Matthew Gray Gubler, Melissa Fumero, Tony Shalhoub"},
+  {kind:"new",date:"2027-02-15",time:"",title:"The Land",net:"Hulu",art:"field",about:"The Cleveland Browns' coach has one last chance to turn the team around. His new quarterback is his son.",who:"Christopher Meloni, Mandy Moore, William H. Macy, Chace Crawford"},
+  {kind:"new",date:"2027-02-18",time:"",title:"The Age of Innocence",net:"Netflix",art:"candles",about:"Edith Wharton's love triangle in Gilded Age New York, told in eight episodes.",who:"Camila Morrone, Ben Radcliffe, Kristine Froseth, Margo Martindale"},
+  {kind:"new",date:"2027-03-03",time:"",title:"Vought Rising",net:"Prime Video",art:"rocket",about:"A murder mystery set in the 1950s that shows where The Boys' favorite corporation came from.",who:"Jensen Ackles, Aya Cash"},
+  {kind:"new",date:"2027-03-25",time:"",title:"Kennedy",net:"Netflix",art:"sail",about:"Joe and Rose Kennedy and their nine children rise to national fame, starting in the 1930s.",who:"Michael Fassbender, Laura Donnelly, Nick Robinson, Joshuah Melnick"},
+
+  // Season premieres
+  {kind:"season",n:14,date:"2027-01-03",time:"20:00",title:"When Calls the Heart",net:"Hallmark Channel"},
+  {kind:"season",n:5,date:"2027-01-05",time:"20:00",title:"Will Trent",net:"ABC"},
+  {kind:"season",n:3,date:"2027-01-05",time:"21:00",title:"High Potential",net:"ABC"},
+  {kind:"season",n:6,date:"2027-01-06",time:"20:00",title:"The Price Is Right at Night",net:"CBS"},
+  {kind:"season",n:15,date:"2027-01-06",time:"20:00",title:"The Masked Singer",net:"Fox"},
+  {kind:"season",n:3,date:"2027-01-06",time:"20:00",title:"Shifting Gears",net:"ABC",about:"Two episodes."},
+  {kind:"season",n:9,date:"2027-01-06",time:"21:00",title:"The Rookie",net:"ABC"},
+  {kind:"season",n:3,date:"2027-01-07",time:"",title:"The Pitt",net:"HBO Max"},
+  {kind:"season",n:3,date:"2027-01-07",time:"20:00",title:"Extracted",net:"Fox",about:"Two-hour premiere."},
+  {kind:"season",n:2,date:"2027-01-14",time:"",title:"3 Body Problem",net:"Netflix"},
+  {kind:"season",n:5,date:"2027-01-14",time:"21:00",title:"The Traitors",net:"Peacock",about:"Alan Cumming hosts."},
+  {kind:"season",n:5,date:"2027-01-15",time:"",title:"Mayor of Kingstown",net:"Paramount+",about:"The final season.",who:"Jeremy Renner"},
+  {kind:"season",n:2,date:"2027-01-19",time:"",title:"Blue Eye Samurai",net:"Netflix"},
+  {kind:"season",n:2,date:"2027-01-20",time:"",title:"Ahsoka",net:"Disney+"},
+  {kind:"season",n:4,date:"2027-01-21",time:"",title:"Ginny & Georgia",net:"Netflix"},
+  {kind:"season",n:6,date:"2027-01-21",time:"20:30",title:"Ghosts",net:"CBS",about:"Also on Mondays from January 25."},
+  {kind:"season",n:3,date:"2027-01-21",time:"22:00",title:"Matlock",net:"CBS"},
+  {kind:"season",n:12,date:"2027-01-22",time:"20:00",title:"Penn & Teller: Fool Us",net:"The CW"},
+  {kind:"season",n:2,date:"2027-01-24",time:"23:00",title:"Common Side Effects",net:"Adult Swim"},
+  {kind:"season",n:4,date:"2027-01-26",time:"22:00",title:"NCIS: Sydney",net:"CBS"},
+  {kind:"season",n:5,date:"2027-01-29",time:"20:00",title:"Celebrity Jeopardy!",net:"ABC",about:"Ken Jennings hosts."},
+  {kind:"season",n:3,date:"2027-02-01",time:"20:00",title:"Murder in a Small Town",net:"Fox"},
+  {kind:"season",n:2,date:"2027-02-01",time:"21:00",title:"Memory of a Killer",net:"Fox"},
+  {kind:"season",n:25,date:"2027-02-08",time:"20:00",title:"American Idol",net:"ABC"},
+  {kind:"season",n:5,date:"2027-02-17",time:"",title:"Invincible",net:"Prime Video"},
+  {kind:"season",n:2,date:"2027-02-17",time:"",title:"Overcompensating",net:"Prime Video"},
+  {kind:"season",n:6,date:"2027-02-18",time:"20:00",title:"Next Level Chef",net:"Fox"},
+  {kind:"season",n:2,date:"2027-02-19",time:"",title:"Presumed Innocent",net:"Apple TV",about:"A new case.",who:"Rachel Brosnahan, Matthew Rhys"},
+  {kind:"season",n:52,date:"2027-02-24",time:"20:00",title:"Survivor",net:"CBS",about:"Two-hour episodes."},
+  {kind:"season",n:2,date:"2027-02-24",time:"",title:"Ballard",net:"Prime Video",about:"All eight episodes at once."},
+  {kind:"season",n:12,date:"2027-02-24",time:"22:00",title:"Undercover Boss",net:"CBS",about:"Drew Carey hosts."},
+  {kind:"season",n:2,date:"2027-03-17",time:"",title:"The Studio",net:"Apple TV"},
+  {kind:"season",n:30,date:"2027-03-21",time:"20:00",title:"The Bachelor",net:"ABC"},
+  {kind:"season",n:5,date:"2027-03-31",time:"",title:"The Morning Show",net:"Apple TV",about:"The final season."},
+
+  // Specials
+  {kind:"special",date:"2026-12-30",time:"21:00",title:"The Year: 2026",net:"ABC",about:"A look back at the year."},
+  {kind:"special",date:"2026-12-31",time:"20:00",title:"Dick Clark's New Year's Rockin' Eve",net:"ABC",about:"Ryan Seacrest and Rita Ora host from Times Square."},
+  {kind:"special",date:"2026-12-31",time:"20:00",title:"New Year's Eve Live: Nashville's Big Bash",net:"CBS",about:"Little Big Town hosts, with Blake Shelton, Miranda Lambert and Keith Urban."},
+  {kind:"special",date:"2026-12-31",time:"20:00",title:"NBC100: The Countdown",net:"NBC",about:"One hundred moments from the network's history."},
+  {kind:"special",date:"2026-12-31",time:"20:00",title:"New Year's Eve Live",net:"CNN",about:"Anderson Cooper and Andy Cohen host."},
+  {kind:"special",date:"2026-12-31",time:"22:30",title:"A Toast to 2026!",net:"NBC",about:"Hoda Kotb and Jenna Bush Hager on the year in pop culture."},
+  {kind:"special",date:"2027-01-03",time:"19:00",title:"Critics Choice Awards",net:"E!",about:"Janelle James hosts. Also on USA."},
+  {kind:"special",date:"2027-01-04",time:"21:00",title:"Ariana Grande: The Eternal Sunshine Tour",net:"NBC",about:"A two-hour concert special."},
+  {kind:"special",date:"2027-01-05",time:"20:00",title:"Golden Eve",net:"CBS",about:"The Golden Globes honor Melissa McCarthy and Sylvester Stallone."},
+  {kind:"special",big:true,date:"2027-01-10",time:"19:30",title:"The Golden Globes",net:"CBS",art:"globe",about:"Nikki Glaser hosts for the third time."},
+  {kind:"special",date:"2027-01-11",time:"tba",title:"Today 75th Anniversary Special",net:"NBC",about:"An hour on the morning show's history, right after The Fall and Rise of Reggie Dinkins."},
+  {kind:"special",date:"2027-01-12",time:"",title:"Jon Rudnitsky: Special Boy",net:"Netflix",about:"Stand-up comedy."},
+  {kind:"special",date:"2027-01-13",time:"",title:"Mat Franco: Magic Reinvented",net:"Netflix",about:"A magic special."},
+  {kind:"special",date:"2027-02-01",time:"20:00",title:"American Idol at 25",net:"ABC",about:"The story of the show, one week before its new season. The title may change."},
+  {kind:"special",big:true,date:"2027-02-07",time:"19:00",title:"The Grammy Awards",net:"ABC",art:"record",about:"Music's big night, live from Los Angeles."},
+  {kind:"special",date:"2027-02-10",time:"20:00",title:"Super Bowl Greatest Commercials",net:"CBS",about:"A Hall of Fame countdown."},
+  {kind:"special",big:true,date:"2027-02-14",time:"18:30",title:"Super Bowl LXI",net:"ABC",art:"ball",about:"Jay-Z headlines the halftime show. Also on ESPN."},
+  {kind:"special",date:"2027-02-28",time:"20:00",title:"The Actor Awards",net:"Netflix",about:"Actors honor actors, live."},
+  {kind:"special",big:true,date:"2027-03-14",time:"19:00",title:"The Oscars",net:"ABC",art:"curtain",about:"Conan O'Brien hosts. Also on Hulu."}
+];
+
+/* ============================================================
+   3. THE DRAWINGS. Original SVG scenes, 400 by 300.
+   ============================================================ */
+const R=(x,y,w,h,f,r=0)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${f}"/>`;
+const C=(x,y,r,f)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}"/>`;
+const P=(d,f)=>`<path d="${d}" fill="${f}"/>`;
+const L=(d,s,w=4)=>`<path d="${d}" fill="none" stroke="${s}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
+const rep=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join("");
+const palm=(x,y,s,f)=>`<g transform="translate(${x} ${y}) scale(${s})">${L("M0 0Q-8 -60 4 -120",f,9)}${P("M4-120Q-40-150-70-108Q-34-124 4-120Q-30-170-62-168Q-14-168 4-120Q20-172 60-164Q24-150 4-120Q50-142 74-100Q40-122 4-120Q-14-110-24-78Q-14-110 4-120Q24-104 34-76Q22-108 4-120",f)}</g>`;
+const ART={
+  twin:()=>R(0,0,200,300,"#f08a5d")+R(200,0,200,300,"#0b6566")+P("M200 40Q118 44 112 116L92 158L112 166Q108 214 146 216L150 300H200Z","#2b1420")+P("M200 40Q282 44 288 116L308 158L288 166Q292 214 254 216L250 300H200Z","#ffe3a6"),
+  rockford:()=>R(0,0,400,300,"#ff8f4a")+C(270,142,72,"#ffd97a")+R(0,170,400,40,"#0b6566")+R(0,206,400,94,"#4a2234")+rep(5,i=>R(10+i*90,268,46,6,"#ffd97a"))+palm(58,222,1.25,"#2b1420")+P("M92 238Q94 214 130 208L170 204Q190 176 222 174L264 176Q286 180 304 204L340 212Q356 216 354 240Z","#d9a441")+P("M184 204Q198 186 222 184V204ZM230 184H258Q274 188 286 204H230Z","#2b1420")+R(92,224,262,6,"#b57f24")+C(144,240,20,"#1a0d14")+C(144,240,9,"#ffe3a6")+C(302,240,20,"#1a0d14")+C(302,240,9,"#ffe3a6"),
+  beach:()=>R(0,0,400,300,"#7fd0cf")+C(318,72,38,"#fff1b8")+R(0,148,400,70,"#16898c")+L("M0 178Q30 166 60 178T120 178T180 178T240 178T300 178T360 178T420 178","#bdeae2",6)+P("M0 214Q120 196 400 216V300H0Z","#ffd488")+L("M124 200L102 284M216 200L238 284M112 248H228","#fff8ea",10)+R(104,188,134,16,"#fff8ea")+R(116,114,108,76,"#d3301d")+R(134,130,46,34,"#2b1420")+P("M98 116L120 88H222L244 116Z","#fff8ea")+L("M206 88V44","#2b1420",5)+P("M208 44L254 56L208 70Z","#ffb52e")+L("M238 204L286 284","#fff8ea",8)+`<g transform="rotate(12 330 250)">${R(318,206,24,72,"#d3301d",12)}</g>`,
+  tabloid:()=>R(0,0,400,300,"#ffb52e")+`<g transform="rotate(-7 200 160)">${R(96,40,220,270,"#8a5a10")}${R(86,30,220,270,"#fff8ea")}${R(102,46,188,40,"#d3301d")}${R(114,58,120,16,"#fff8ea")}${R(102,98,110,120,"#2b1420")}${C(157,144,24,"#e9c6a8")}${P("M116 218Q120 176 157 176T198 218Z","#e9c6a8")}${R(128,136,58,15,"#2b1420")}${rep(6,i=>R(224,100+i*20,66-(i%3)*10,9,"#2b1420"))}${rep(3,i=>R(102,232+i*18,188-(i*24),9,"#6a4d58"))}</g>`,
+  cash:()=>R(0,0,400,300,"#7a2560")+P("M200 0L20 300H380Z","#93347a")+[[60,5],[158,9],[256,7]].map(([x,n])=>rep(n,i=>R(x,250-i*22,84,20,i%2?"#4f9a62":"#3b8050",3)+R(x+32,250-i*22,20,20,"#ffe3a6"))).join("")+R(0,270,400,30,"#2b1420"),
+  wall:()=>R(0,0,400,300,"#1d2b45")+P("M330 26L40 150L150 260Z","#ffe9a8")+C(334,26,16,"#fff8ea")+R(0,120,400,180,"#5c4350")+rep(6,r=>rep(6,i=>R(i*76-(r%2)*38,122+r*31,72,27,"#7a5a66",2)))+`<ellipse cx="128" cy="196" rx="76" ry="66" fill="#ffe9a8"/>`+L("M128 112Q120 190 130 300","#a3672a",6)+C(128,152,13,"#2b1420")+P("M112 168Q128 160 146 168L150 214L160 250L148 254L132 222L118 256L106 252L112 214Z","#2b1420")+L("M118 174L126 142M142 174L130 190","#2b1420",9),
+  north:()=>R(0,0,400,300,"#16455c")+C(300,70,30,"#ffe3a6")+P("M0 210L90 90L150 160L220 60L320 180L400 120V300H0Z","#2f7186")+P("M220 60L190 100L214 96L228 112L248 94Z","#fff8ea")+rep(9,i=>P(`M${i*50-10} 252L${i*50+16} ${150+(i%3)*22}L${i*50+42} 252Z`,"#0c2a37"))+R(0,246,400,54,"#0a1f29")+P("M128 266L140 240H170L186 216H248L268 240L298 246V266Z","#fff8ea")+P("M192 222H214V240H180ZM220 222H244L256 240H220Z","#16455c")+R(202,206,14,10,"#e8402b")+R(218,206,14,10,"#4aa3ff")+C(164,268,14,"#000")+C(268,268,14,"#000"),
+  city:()=>R(0,0,400,300,"#2a1a4a")+R(0,120,400,60,"#e0563a")+R(0,92,400,34,"#8a2f5c")+P("M0 160Q90 120 180 160T400 140V300H0Z","#1a0d24")+rep(15,i=>R(150+i*11,132-(i*37%60),9,60+(i*37%60),"#1a0d24"))+rep(70,i=>C((i*67)%400,176+(i*41)%74,1.8,i%4?"#ffd97a":"#ff8f4a"))+P("M0 300V262H70L104 222H296L330 262H400V300Z","#0b0610")+R(150,204,48,18,"#e8402b",5)+R(204,204,48,18,"#3f8cff",5),
+  blinds:()=>R(0,0,400,300,"#b52a1a")+rep(9,i=>R(0,i*34,400,16,"#e8583a"))+P("M150 300Q148 246 196 232L200 210Q164 200 168 150H256Q258 200 226 212L230 232Q276 244 280 300Z","#1a0d14")+P("M112 150Q160 132 172 128L180 76Q212 58 246 76L254 128Q270 134 312 150Q212 172 112 150Z","#1a0d14")+P("M173 122L176 106H250L253 122Z","#b52a1a"),
+  road:()=>R(0,0,400,300,"#1b2438")+R(0,120,400,180,"#0f1522")+P("M170 120H230L400 300H0Z","#2c3448")+P("M200 130L120 300H290Z","#4d5468")+rep(4,i=>P(`M${198-i*2} ${136+i*40}h${4+i*4}l${2+i} ${22+i*4}h-${8+i*6}Z`,"#ffe3a6"))+C(200,214,34,"#d3301d")+C(200,214,20,"#ee5a42")+rep(5,i=>L(`M${26+i*28} 120V${40+(i%2)*24}M${376-i*28} 120V${52-(i%2)*16}`,"#0a0f1a",7)),
+  ship:()=>R(0,0,400,300,"#b9c9c4")+C(90,80,34,"#fff8ea")+P("M0 176L80 120L150 170L260 104L400 180V220H0Z","#7d99a0")+L("M204 210V40","#4a2a1a",8)+P("M118 56H290Q306 112 290 166H118Q136 112 118 56Z","#fff8ea")+rep(3,i=>P(`M${136+i*56} 56h28q8 56 0 110h-28q10-56 0-110Z`,"#b52a1a"))+P("M56 128Q48 112 62 104Q82 108 76 132Q86 214 160 218H262Q326 214 336 138Q350 126 344 108Q364 118 356 142Q350 250 256 256H150Q62 250 56 128Z","#4a2a1a")+rep(6,i=>C(128+i*30,222,13,i%2?"#ffb52e":"#b52a1a")+C(128+i*30,222,4,"#2b1420"))+P("M0 244Q50 230 100 244T200 244T300 244T400 244V300H0Z","#23525e"),
+  grid:()=>R(0,0,400,300,"#1a0b3d")+C(200,128,74,"#ff4f8b")+rep(5,i=>R(120,116+i*17,160,5+i,"#1a0b3d"))+rep(12,i=>R(i*36-6,86+(i*53%60),28,120,"#0d0524"))+rep(30,i=>R(4+(i*61)%390,100+(i*29)%84,4,4,i%2?"#5ff0e0":"#ff9fc4"))+R(0,186,400,114,"#0d0524")+rep(13,i=>L(`M200 186L${-280+i*80} 300`,"#5ff0e0",2))+[196,212,236,270].map(y=>L(`M0 ${y}H400`,"#5ff0e0",2)).join("")+P("M92 214H190L182 256Q144 276 108 254ZM210 214H308L292 254Q256 276 218 256Z","#0a0418")+L("M84 214H316","#ff4f8b",7)+P("M108 222H140L122 250Z","#ff4f8b")+P("M226 222H258L236 250Z","#ff4f8b"),
+  whale:()=>`<defs><linearGradient id="sea" x2="0" y2="1"><stop stop-color="#3fb8c9"/><stop offset="1" stop-color="#0a3a66"/></linearGradient></defs>`+R(0,0,400,300,"url(#sea)")+P("M60 0H130L60 300H-60ZM210 0H250L230 300H140Z","rgba(255,255,255,.1)")+P("M44 160Q60 94 176 98Q270 102 318 146Q340 130 338 102Q358 112 362 136Q382 122 396 132Q384 164 348 166Q286 226 160 220Q56 216 44 160Z","#12304f")+P("M48 172Q110 186 214 176Q190 218 150 219Q58 214 48 172Z","#d6ebe6")+rep(6,i=>L(`M${76+i*20} ${184+i}Q${88+i*20} ${200} ${84+i*20} 212`,"#7fb0b8",2))+P("M182 188Q200 246 246 250Q236 212 224 184Z","#0c243d")+C(96,154,5,"#fff8ea")+rep(8,i=>C(40+(i*83)%330,40+(i*47)%50,3+i%4,"rgba(255,255,255,.5)")),
+  flamingo:()=>R(0,0,400,300,"#8fdcd0")+C(70,64,30,"#fff1b8")+R(220,96,200,120,"#fff8ea")+P("M206 98L310 48L420 98Z","#f08a5d")+R(250,124,40,44,"#0b6566")+R(318,124,46,92,"#d3301d")+R(0,212,400,88,"#4f9a62")+`<ellipse cx="300" cy="268" rx="110" ry="26" fill="#2fa9c4"/>`+L("M130 196V286M156 196V240L146 252V286","#2b1420",5)+P("M84 176Q100 136 150 144Q202 152 206 196Q150 218 110 204Q88 196 84 176Z","#ff7f9e")+L("M100 170Q60 140 88 104Q112 74 92 58","#ff7f9e",15)+C(88,58,14,"#ff7f9e")+P("M80 50L52 62L56 78L82 68Z","#fff8ea")+P("M52 62L48 82L58 78Z","#2b1420")+C(88,55,3,"#2b1420")+P("M126 164Q170 160 196 190Q150 200 126 164Z","#e85c80"),
+  lens:()=>R(0,0,400,300,"#ff6f4a")+R(0,0,400,90,"#ffb52e")+R(0,90,400,60,"#ff9340")+R(0,226,400,74,"#7a2560")+palm(62,240,1.15,"#2b1420")+palm(346,238,1.4,"#2b1420")+L("M242 184L300 262","#2b1420",24)+C(194,130,82,"#2b1420")+C(194,130,68,"#ffe3a6")+`<clipPath id="lc"><circle cx="194" cy="130" r="68"/></clipPath><g clip-path="url(#lc)">${C(194,150,44,"#ff6f4a")}${R(120,150,150,60,"#0b6566")}${rep(3,i=>R(166+i*8,158+i*13,56-i*16,5,"#ffe3a6"))}</g>`,
+  lamp:()=>R(0,0,400,300,"#14323a")+P("M200 92L56 300H344Z","#ffe3a6")+L("M200 0V56","#0a1a1f",6)+P("M150 94Q156 52 200 50Q244 52 250 94Z","#d3301d")+R(110,214,180,14,"#4a2a1a")+L("M126 228V292M274 228V292","#4a2a1a",10)+P("M176 214Q164 178 200 176Q236 178 224 214Z","#fff")+L("M224 186Q246 186 236 206H226M176 200Q160 198 156 184","#fff",7)+C(200,174,6,"#0b6566")+R(248,196,24,18,"#fff",4)+P("M34 300V202Q34 190 48 190H56V244H98V300H86V256H46V300ZM366 300V202Q366 190 352 190H344V244H302V300H314V256H354V300Z","#0a1a1f"),
+  pole:()=>R(0,0,400,300,"#0b6566")+R(40,40,140,170,"#ffe3a6",8)+R(52,52,116,146,"#bfe3dc",4)+P("M60 190L130 60H160L90 190Z","#e6f6f1")+R(0,250,400,50,"#2b1420")+`<clipPath id="pc"><rect x="270" y="74" width="60" height="150"/></clipPath>`+R(270,74,60,150,"#fff8ea")+`<g clip-path="url(#pc)">${rep(6,i=>P(`M270 ${70+i*46}L330 ${30+i*46}V${50+i*46}L270 ${90+i*46}Z`,i%2?"#2b5fb0":"#d3301d"))}</g>`+R(258,58,84,20,"#c9b089",6)+R(258,220,84,20,"#c9b089",6)+C(300,44,20,"#ffe3a6")+R(286,238,28,16,"#c9b089")+P("M66 250V226H94V210Q74 208 72 190H60V178H166V190H154Q152 208 130 210V226H158V250Z","#d3301d")+P("M80 180V114Q80 100 98 100H128Q146 100 146 114V180Z","#a31f12")+R(94,82,38,24,"#a31f12",8),
+  piano:()=>R(0,0,400,300,"#f7b2b7")+P("M100 0L20 190H200ZM300 0L200 190H380Z","#ffd6d2")+R(0,186,400,114,"#2b1420")+rep(10,i=>R(i*40+2,198,36,102,"#fff8ea",3))+rep(10,i=>[2,6,9].includes(i)?"":R(i*40+28,198,24,62,"#2b1420"))+C(112,92,24,"#7a2560")+P("M70 186Q72 122 112 122T154 186Z","#7a2560")+C(288,92,24,"#0b6566")+P("M246 186Q248 122 288 122T330 186Z","#0b6566")+L("M170 60Q200 30 230 60","#d3301d",5)+C(170,64,8,"#d3301d")+C(230,64,8,"#d3301d")+L("M177 62V36L237 36V62","#d3301d",5),
+  board:()=>R(0,0,400,300,"#8a5a2b")+R(14,14,372,236,"#1d4a42",4)+`<g fill="none" stroke="#e8f2e4" stroke-width="4" stroke-linecap="round"><path d="M40 60H92M40 60V104M40 82H78M40 104H92M108 74H138M108 90H138M154 104V70Q170 58 176 74V104M176 74Q192 58 198 74V104M242 74Q214 62 212 86T242 98M250 50Q262 40 264 52T250 66H268"/><circle cx="316" cy="76" r="26"/><path d="M316 76L334 58M40 150L96 220H40ZM40 208H52V220M300 130Q320 170 366 150"/></g>`+C(212,186,42,"#e9c6a8")+P("M168 190Q128 196 140 164Q116 144 148 134Q146 104 180 116Q200 92 222 112Q256 98 262 130Q296 134 276 162Q296 188 258 190Q262 158 236 150Q196 160 176 148Q164 160 168 190Z","#fff8ea")+L("M184 180H204M220 180H240","#2b1420",3)+C(194,184,12,"rgba(43,20,32,.25)")+C(230,184,12,"rgba(43,20,32,.25)")+P("M196 206Q212 196 230 206Q212 214 196 206Z","#fff8ea")+P("M140 300Q144 232 212 230T286 300Z","#d3301d")+R(0,262,130,38,"#6d441e"),
+  field:()=>R(0,0,400,300,"#ff8a3c")+P("M0 90Q200 40 400 90V170H0Z","#4a1f12")+rep(90,i=>C(6+(i*43)%394,96+(i*17)%62,3,["#ffb52e","#fff8ea","#ff8a3c"][i%3]))+rep(2,i=>L(`M${40+i*320} 110V20`,"#2b1420",6)+R(14+i*320,8,52,20,"#fff8ea",3))+R(0,164,400,136,"#3f8a4e")+rep(5,i=>P(`M${200+(i-2)*46-3} 164h6L${200+(i-2)*120+6} 300h-12Z`,"#fff8ea"))+L("M200 176V140M150 60V140H250V60","#ffe14d",8)+`<g transform="rotate(-28 210 236)"><ellipse cx="210" cy="236" rx="74" ry="42" fill="#7a3a1a"/>${P("M136 236Q170 276 210 278T284 236Q250 262 210 262T136 236Z","#5a2810")}${L("M184 226H236M194 217V235M210 217V235M226 217V235","#fff8ea",5)}</g>`,
+  candles:()=>R(0,0,400,300,"#4a1230")+P("M0 0H86Q100 150 40 300H0ZM400 0H314Q300 150 360 300H400Z","#8a1f3c")+P("M30 0H52Q60 150 20 300H0ZM370 0H348Q340 150 380 300H400Z","#6a1530")+C(200,96,110,"#6d2440")+C(200,96,74,"#8f3a44")+L("M110 176Q112 222 200 222T290 176M200 170V270","#ffb52e",10)+P("M140 288Q144 262 200 262T260 288Z","#ffb52e")+[[110,110],[200,86],[290,110]].map(([x,y])=>R(x-10,y,20,72,"#fff8ea",3)+P(`M${x} ${y-44}Q${x+18} ${y-14} ${x} ${y-4}Q${x-18} ${y-14} ${x} ${y-44}Z`,"#ffd24a")+R(x-20,y+68,40,10,"#ffb52e",4)).join(""),
+  rocket:()=>R(0,0,400,300,"#1b7f8c")+rep(12,i=>P("M200 150L186 -160H214Z","#2a95a0").replace("<path",`<path transform="rotate(${i*30} 200 150)"`))+P("M200 26L230 108L318 110L248 162L274 246L200 196L126 246L152 162L82 110L170 108Z","#d3301d")+P("M200 26V196L126 246L152 162L82 110L170 108Z","#ee5a42")+P("M200 62Q230 98 224 172H176Q170 98 200 62Z","#fff8ea")+C(200,118,12,"#1b7f8c")+P("M176 140L152 180L178 172ZM224 140L248 180L222 172Z","#ffb52e")+P("M184 174H216L200 222Z","#ffb52e"),
+  sail:()=>R(0,0,400,300,"#f6c48a")+C(300,150,48,"#ff8f4a")+R(0,176,400,124,"#2f6f8c")+P("M0 176V150Q40 140 80 160L140 176Z","#5b4a3a")+R(44,108,16,46,"#fff8ea")+P("M40 108H64L52 94Z","#d3301d")+L("M200 214V34","#4a2a1a",6)+P("M208 40Q300 120 296 200H208Z","#fff8ea")+P("M192 56Q140 140 118 200H192Z","#ffe9cf")+P("M104 212H312Q290 252 254 252H150Q118 250 104 212Z","#7a2a1a")+R(106,212,204,7,"#fff8ea")+L("M20 258H100M140 274H250M290 262H380M250 196H350","#8fc0cf",5),
+  globe:()=>R(0,0,400,300,"#d98a14")+C(200,120,130,"#ffb52e")+C(200,114,72,"#fff1b8")+L("M128 114H272M200 42V186M200 42Q140 114 200 186M200 42Q260 114 200 186M142 72Q200 92 258 72M142 156Q200 136 258 156","#b56d08",5)+R(188,186,24,40,"#7a4a08")+R(154,226,92,50,"#2b1420",4)+R(172,240,56,10,"#ffb52e"),
+  record:()=>R(0,0,400,300,"#d3301d")+C(190,160,126,"#1a0d14")+[108,92,76,60].map(r=>`<circle cx="190" cy="160" r="${r}" fill="none" stroke="#4a3440" stroke-width="2"/>`).join("")+P("M190 160L262 56A126 126 0 0 1 300 100Z","#4a3440")+C(190,160,42,"#ffb52e")+C(190,160,7,"#1a0d14")+C(346,60,24,"#fff8ea")+L("M346 60L330 170L276 206","#fff8ea",9)+`<g transform="rotate(-34 268 212)">${R(250,202,38,20,"#2b1420",4)}</g>`,
+  ball:()=>R(0,0,400,300,"#0b6566")+P("M40 0L0 60V300H400V60L360 0Z","#0f7a78")+P("M20 0H70L230 300H60ZM380 0H330L170 300H340Z","rgba(255,227,166,.28)")+`<g transform="rotate(-32 200 156)"><ellipse cx="200" cy="156" rx="142" ry="82" fill="#9a4a1f"/>${P("M58 156Q110 238 200 238T342 156Q290 206 200 206T58 156Z","#6d2f10")}${P("M92 104Q104 156 92 208L112 220Q126 156 112 92ZM308 104Q296 156 308 208L288 220Q274 156 288 92Z","#fff8ea")}${L("M150 146H250M168 130V162M190 130V162M212 130V162M234 130V162","#fff8ea",8)}</g>`,
+  curtain:()=>R(0,0,400,300,"#3a0d18")+P("M200 -20L70 300H330Z","#ffe3a6")+P("M0 0H120Q130 160 60 300H0ZM400 0H280Q270 160 340 300H400Z","#c22a1c")+rep(3,i=>P(`M${14+i*34} 0h14Q${40+i*30} 160 ${8+i*18} 300h-12Q${24+i*30} 160 ${14+i*34} 0ZM${386-i*34} 0h-14Q${360-i*30} 160 ${392-i*18} 300h12Q${376-i*30} 160 ${386-i*34} 0Z`,"#8f1a12"))+P("M0 0H400V34Q350 62 300 34T200 34T100 34T0 34Z","#e0442f")+P("M160 90H240V130Q240 176 208 182V214H232V230H168V214H192V182Q160 176 160 130Z","#d99a1c")+L("M160 104H138Q136 146 166 150M240 104H262Q264 146 234 150","#d99a1c",9)+P("M174 98H188V150Q176 140 174 98Z","#ffe08a")+R(156,230,88,34,"#2b1420")
+};
+let artId=0;
+const draw=(name)=>{ // ids inside a drawing are made unique so a scene can appear twice on the page
+  const u="a"+(++artId), body=(ART[name]||ART.tabloid)().replace(/id="(\w+)"/g,`id="$1${u}"`).replace(/url\(#(\w+)\)/g,`url(#$1${u})`);
+  return `<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${body}</svg>`;
+};
+
+/* ============================================================
+   4. HOW THE PAGE WORKS. No need to change anything below.
+   ============================================================ */
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const pad=n=>String(n).padStart(2,"0");
+const now=new Date();
+const today=`${now.getFullYear()}-${pad(now.getMonth()+1)}-${pad(now.getDate())}`;
+const asDate=d=>{const [y,m,x]=d.split("-").map(Number);return new Date(y,m-1,x)};
+const fmt=(d,o)=>asDate(d).toLocaleDateString("en-US",o);
+const shortDay=d=>d===today?"Today":fmt(d,{weekday:"short",month:"short",day:"numeric"});
+const clock=t=>{const [h,m]=t.split(":").map(Number);return `${h%12||12}${m?":"+pad(m):""} ${h<12?"a.m.":"p.m."}`};
+const timeText=s=>s.time===""?"Streaming":s.time==="tba"?"Time to come":clock(s.time);
+const timed=s=>/^\d/.test(s.time);
+const line=s=>`${shortDay(s.date)}${timed(s)?", "+clock(s.time):""} on ${s.net}`;
+const keyOf=s=>s.date+"|"+s.title;
+const KIND={new:"New show",season:"Season premiere",special:"Special"};
+
+const order=s=>s.date+(timed(s)?s.time:"00:00");
+const list=SHOWS.filter(s=>s.date>=today).sort((a,b)=>order(a)<order(b)?-1:order(a)>order(b)?1:0);
+const of=k=>list.filter(s=>s.kind===k);
+
+/* Circled shows, remembered in this browser */
+let mine=new Set();
+try{mine=new Set(JSON.parse(localStorage.getItem("nextup-circled")||"[]"))}catch(e){}
+const save=()=>{try{localStorage.setItem("nextup-circled",JSON.stringify([...mine]))}catch(e){}};
+const RING='<svg viewBox="0 0 200 60" preserveAspectRatio="none" aria-hidden="true"><path d="M58 7C120-2 196 8 195 31C194 55 128 58 84 56C38 55 4 46 6 29C8 12 60 3 134 9"/></svg>';
+const ring=s=>`<span class="ring">${esc(s.title)}${RING}</span>`;
+const pen=s=>{const on=mine.has(keyOf(s));return `<button class="pen" type="button" data-pen="${esc(keyOf(s))}" aria-pressed="${on}" aria-label="Circle ${esc(s.title)}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1-5L16 4l4 4L9 19z"/><path d="M13 7l4 4"/></svg><span>${on?"Circled":"Circle it"}</span></button>`};
+const mark=s=>` data-show="${esc(keyOf(s))}"`;
+const cls=(s,c)=>`class="${c}${mine.has(keyOf(s))?" on":""}"${mark(s)}`;
+const who=s=>s.who?`<p class="who">${esc(s.who)}</p>`:"";
+const empty='<p class="lede">Nothing on the schedule right now. New dates are on the way.</p>';
+
+/* Hero */
+$("count").textContent=list.length?`${list.length} premieres and specials between now and ${fmt(list[list.length-1].date,{month:"long",day:"numeric"})}.`:"New dates are on the way.";
+const reel=list.filter(s=>s.art);
+// The cover story is the first new show that has a cast listed
+const cover=list.find(s=>s.kind==="new"&&s.who&&s.about.length>70);
+let ch=Math.max(0,reel.indexOf(cover));
+const tune=()=>{
+  const s=reel[ch];
+  if(!s){$("tvpic").innerHTML=draw("record");$("tvname").textContent="NextUp";$("tvwhen").textContent="New dates soon";$("knob").hidden=true;return}
+  $("tvpic").innerHTML=draw(s.art);$("tvname").textContent=s.title;$("tvwhen").textContent=line(s);$("chan").textContent="Ch "+(ch+2);
+};
+tune();
+$("knob").addEventListener("click",()=>{
+  ch=(ch+1)%reel.length;tune();
+  $("knob").style.transform=`rotate(${ch*30}deg)`;
+  const n=$("snow");n.classList.remove("on");void n.offsetWidth;n.classList.add("on");
+});
+
+/* New shows */
+const fresh=of("new"),NEW_FIRST=10,SEA_FIRST=12;
+const card=s=>`<article ${cls(s,"card")}><div class="pic">${draw(s.art)}</div><p class="when">${esc(line(s))}</p><h3>${ring(s)}</h3><p>${esc(s.about||"")}</p>${who(s)}${pen(s)}</article>`;
+if(fresh.length){
+  const top=cover||fresh[0], rest=fresh.filter(s=>s!==top);
+  $("lead").innerHTML=`<article ${cls(top,"lead dark")}><div class="pic">${draw(top.art)}</div><div class="txt"><p class="when">${esc(line(top))}</p><h3>${ring(top)}</h3><p>${esc(top.about||"")}</p>${who(top)}${pen(top)}</div></article>`;
+  const show=n=>{$("cards").innerHTML=rest.slice(0,n).map(card).join("")};
+  show(NEW_FIRST-1);
+  $("moreNew").hidden=rest.length<=NEW_FIRST-1;
+  $("moreNew").textContent=`Show all ${fresh.length} new shows`;
+  $("moreNew").addEventListener("click",()=>{const at=NEW_FIRST-1;show(rest.length);$("moreNew").hidden=true;$("cards").children[at].querySelector("button").focus({preventScroll:true})});
+}else{$("lead").innerHTML=empty;$("moreNew").hidden=true}
+
+/* Season premieres */
+const sea=of("season");
+const seaRow=s=>`<article class="sea"><p class="num"><small>Season</small>${esc(s.n)}</p><div><h3>${esc(s.title)}</h3><p>${esc(line(s))}</p>${s.about?`<p class="tag">${esc(s.about)}</p>`:""}</div></article>`;
+$("sgrid").innerHTML=sea.length?sea.slice(0,SEA_FIRST).map(seaRow).join(""):empty;
+$("moreSea").hidden=sea.length<=SEA_FIRST;
+$("moreSea").textContent=`Show all ${sea.length} season premieres`;
+$("moreSea").addEventListener("click",()=>{$("sgrid").innerHTML=sea.map(seaRow).join("");$("moreSea").hidden=true;const n=$("sgrid").children[SEA_FIRST];n.tabIndex=-1;n.focus({preventScroll:true})});
+
+/* Specials */
+const spe=of("special");
+$("nights").innerHTML=spe.filter(s=>s.big).map(s=>`<article class="night">${draw(s.art)}<div><p class="when">${esc(line(s))}</p><h3>${esc(s.title)}</h3><p>${esc(s.about||"")}</p></div></article>`).join("")||(spe.length?"":empty);
+$("slist").innerHTML=spe.filter(s=>!s.big).map(s=>`<li><span class="when">${esc(shortDay(s.date))}</span><h3>${esc(s.title)}</h3><span class="net">${esc(s.net)}, ${esc(timeText(s).replace(/^[A-Z]/,c=>c.toLowerCase()))}</span><p>${esc(s.about||"")}</p></li>`).join("");
+
+/* Calendar */
+let kind="all";
+[...new Set(list.map(s=>s.net))].sort((a,b)=>a.localeCompare(b)).forEach(n=>$("netpick").add(new Option(n,n)));
+const row=s=>`<div ${cls(s,"row")}><span class="t">${esc(timeText(s))}</span><div><p class="n">${ring(s)}</p><p class="m"><span class="kind ${s.kind}">${KIND[s.kind]}${s.n?" "+esc(s.n):""}</span> on ${esc(s.net)}</p></div>${pen(s)}</div>`;
+const render=()=>{
+  const q=$("find").value.trim().toLowerCase(),net=$("netpick").value;
+  const hits=list.filter(s=>(kind==="all"||(kind==="mine"?mine.has(keyOf(s)):s.kind===kind))&&(!net||s.net===net)&&(!q||[s.title,s.net,s.who,s.about].join(" ").toLowerCase().includes(q)));
+  const days={};hits.forEach(s=>(days[s.date]=days[s.date]||[]).push(s));
+  $("days").innerHTML=Object.keys(days).map(d=>`<section class="day"><h3>${fmt(d,{month:"long",day:"numeric"})}<span>${d===today?"Today":fmt(d,{weekday:"long"})}</span></h3><div>${days[d].map(row).join("")}</div></section>`).join("")
+    ||`<p class="none">${kind==="mine"&&!q&&!net?"You haven't circled anything yet. Press “Circle it” next to a show and it will be here.":list.length?"No listings match. Try another title or network.":"New dates are on the way."}</p>`;
+  $("found").textContent=`${hits.length} listing${hits.length===1?"":"s"}`;
+  $("ics").hidden=!list.some(s=>mine.has(keyOf(s)));
+};
+render();
+$("find").addEventListener("input",render);
+$("netpick").addEventListener("change",render);
+$("chips").addEventListener("click",e=>{
+  const b=e.target.closest("button");if(!b)return;
+  kind=b.dataset.k;[...$("chips").children].forEach(x=>x.setAttribute("aria-pressed",x===b));render();
+});
+document.addEventListener("click",e=>{
+  const b=e.target.closest("[data-pen]");if(!b)return;
+  const k=b.dataset.pen,on=!mine.has(k);
+  on?mine.add(k):mine.delete(k);save();
+  document.querySelectorAll("[data-show]").forEach(n=>{
+    if(n.dataset.show!==k)return;
+    n.classList.toggle("on",on);n.classList.toggle("fresh",on);
+    const p=n.querySelector("[data-pen]");p.setAttribute("aria-pressed",on);p.lastElementChild.textContent=on?"Circled":"Circle it";
+  });
+  if(kind==="mine"){render();const n=$("days").querySelector("[data-pen]");(b.isConnected?b:n||$("chips").lastElementChild).focus({preventScroll:true})}
+  else $("ics").hidden=!list.some(s=>mine.has(keyOf(s)));
+});
+
+/* Calendar file (.ics) for circled shows */
+const utcStamp=ms=>new Date(ms).toISOString().replace(/[-:]|\.\d{3}/g,"");
+const eastern=s=>{ // Eastern wall time to a real moment, summer or winter
+  const [y,m,d]=s.date.split("-").map(Number),[h,n]=s.time.split(":").map(Number);
+  const guess=Date.UTC(y,m-1,d,h+5,n);
+  const hour=+new Intl.DateTimeFormat("en-US",{timeZone:"America/New_York",hour:"numeric",hourCycle:"h23"}).format(guess);
+  return hour===h?guess:guess-36e5;
+};
+const icsText=t=>String(t).replace(/([\\;,])/g,"\\$1").replace(/\n/g,"\\n");
+const icsFile=()=>["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//NextUp//Premieres//EN",...list.filter(s=>mine.has(keyOf(s))).flatMap(s=>{
+  const next=asDate(s.date);next.setDate(next.getDate()+1);
+  const when=timed(s)?[`DTSTART:${utcStamp(eastern(s))}`,`DTEND:${utcStamp(eastern(s)+36e5)}`]
+    :[`DTSTART;VALUE=DATE:${s.date.replace(/-/g,"")}`,`DTEND;VALUE=DATE:${next.getFullYear()}${pad(next.getMonth()+1)}${pad(next.getDate())}`];
+  return ["BEGIN:VEVENT",`UID:${s.date}-${s.title.toLowerCase().replace(/[^a-z0-9]+/g,"-")}@nextup`,`DTSTAMP:${utcStamp(Date.now())}`,...when,`SUMMARY:${icsText(s.title)} (${icsText(s.net)})`,`DESCRIPTION:${icsText(KIND[s.kind]+(s.n?" "+s.n:""))}`,"END:VEVENT"];
+}),"END:VCALENDAR"].join("\r\n");
+$("ics").addEventListener("click",()=>{
+  const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([icsFile()],{type:"text/calendar"}));
+  a.download="nextup-shows.ics";document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),5000);
+});
+
+/* Mobile menu */
+const menu=o=>{$("links").classList.toggle("open",o);$("burger").setAttribute("aria-expanded",o)};
+$("burger").addEventListener("click",()=>menu($("burger").getAttribute("aria-expanded")!=="true"));
+$("links").addEventListener("click",e=>{if(e.target.closest("a"))menu(false)});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&$("links").classList.contains("open")){menu(false);$("burger").focus()}});
+
+/* Contact */
+const ICON={
+  Instagram:'<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><path d="M17.2 6.8h.01"/>',
+  Facebook:'<path d="M14 21v-8h3l.6-3.6H14V7.3c0-1 .5-1.9 2-1.9h1.8V2.3S16.3 2 14.9 2C12 2 10.3 3.7 10.3 6.8v2.6H7V13h3.3v8"/>',
+  YouTube:'<rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9l5 3-5 3z"/>'
+};
+$("mail").textContent=CONFIG.email;$("mail").href="mailto:"+CONFIG.email;
+$("social").innerHTML=Object.entries(CONFIG.social).filter(([,u])=>u).map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener" aria-label="${esc(n)}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[n]||'<circle cx="12" cy="12" r="9"/>'}</svg></a>`).join("");
+$("social").hidden=!$("social").children.length;
+$("form").action=CONFIG.formUrl;
+const say=(t,c)=>{$("said").textContent=t;$("said").className="said full "+c};
+$("form").addEventListener("submit",async e=>{
+  e.preventDefault();
+  const f=e.target,bad=[...f.elements].find(x=>x.willValidate&&!x.checkValidity());
+  if(bad){say(bad.type==="email"&&bad.value?"That email address doesn't look right.":"Please fill in your name, email and message.","bad");bad.focus();return}
+  if(CONFIG.formUrl.includes("web3forms")&&!CONFIG.formKey){say("This form isn't connected yet, so nothing was sent. Please use the email address instead.","bad");return}
+  const data=new FormData(f);
+  if(CONFIG.formKey){data.append("access_key",CONFIG.formKey);data.append("subject","NextUp: "+data.get("topic"))}
+  $("send").disabled=true;say("Sending…","");
+  try{
+    const r=await fetch(CONFIG.formUrl,{method:"POST",body:data,headers:{Accept:"application/json"}});
+    if(!r.ok)throw 0;
+    f.reset();say("Thanks! Your message is on its way.","ok");
+  }catch(err){say("That didn't send. Please try again, or use the email address.","bad")}
+  $("send").disabled=false;
+});
+
+$("asof").textContent=fmt(UPDATED,{month:"long",day:"numeric",year:"numeric"});
+$("year").textContent=now.getFullYear();
+}
+</script>
+</body>
+</html>
